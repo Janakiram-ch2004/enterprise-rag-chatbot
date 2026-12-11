@@ -15,7 +15,7 @@ from sqlalchemy import (
     event,
     text,
 )
-from sqlalchemy.orm import declarative_base, sessionmaker, relationship
+from sqlalchemy.orm import Session, declarative_base, sessionmaker, relationship
 from backend.config import DATABASE_URL
 
 engine = create_engine(
